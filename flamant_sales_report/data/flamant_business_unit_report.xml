@@ -312,6 +312,7 @@
         <field name="name">Wholesale</field>
         <field name="code">FLM_BU_WHS</field>
         <field name="sequence">30</field>
+        <field name="hierarchy_level">0</field>
     </record>
     <record id="flamant_bu_expr_wholesale_omzet" model="account.report.expression">
         <field name="report_line_id" ref="flamant_bu_line_wholesale"/>
@@ -347,6 +348,7 @@
         <field name="name">Other (Outlet)</field>
         <field name="code">FLM_BU_OTHER</field>
         <field name="sequence">40</field>
+        <field name="hierarchy_level">0</field>
     </record>
     <record id="flamant_bu_expr_other_omzet" model="account.report.expression">
         <field name="report_line_id" ref="flamant_bu_line_other"/>
@@ -382,6 +384,7 @@
         <field name="name">TOTAAL</field>
         <field name="code">FLM_BU_TOTAL</field>
         <field name="sequence">100</field>
+        <field name="hierarchy_level">0</field>
     </record>
     <record id="flamant_bu_expr_total_omzet" model="account.report.expression">
         <field name="report_line_id" ref="flamant_bu_line_total"/>
